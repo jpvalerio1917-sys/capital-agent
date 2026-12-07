@@ -1,0 +1,10 @@
+# Datos personales (aportes reales) — nunca se suben a GitHub
+data/aportes.json
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
